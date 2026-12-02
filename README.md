@@ -2,7 +2,7 @@
 
 Portal de Techo, una plataforma de arriendos para estudiantes, para inquilinos, propietarios y técnicos. Es una aplicación de una sola página (React, Vite y TypeScript) que sirve nginx sin privilegios en el puerto 4101.
 
-> Proyecto académico, no es un canal oficial de la Universidad Distrital.
+> Proyecto académico, no es un canal oficial de la Universidad Distrital. Los datos que ves son de prueba.
 
 | Pantalla | Inquilinos | Propietarios | Técnicos |
 | --- | --- | --- | --- |
